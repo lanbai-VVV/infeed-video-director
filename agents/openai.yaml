@@ -1,0 +1,6 @@
+interface:
+  display_name: "信息流广告视频导演"
+  short_description: "策划信息流广告，审稿后用 Sand AI 官方 MAGI-2 生成视频"
+  default_prompt: "使用 $infeed-video-director 策划这次广告视频，展示扩写后的完整提示词，让我选择直接生成视频、先生成 1–9 张关键帧或修改提示词，等我确认后执行。"
+policy:
+  allow_implicit_invocation: true
