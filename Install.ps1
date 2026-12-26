@@ -40,6 +40,7 @@ try {
         'SKILL.md'
         'agents\openai.yaml'
         'references\magi-2-api.md'
+        'references\short-video-direction.md'
         'scripts\magi2_sand.py'
         'scripts\Invoke-Magi2.ps1'
         'scripts\Magi2Credential.ps1'

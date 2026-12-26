@@ -176,6 +176,12 @@ def inspection(args: argparse.Namespace) -> int:
               '- 待核验：对白内容、说话人、发音及口型同步；静音区间和音轨存在不能证明合格。',
               '- 待核验：对照需求的交付内容、时间分配、剪辑点与最终版本。',
               '', '记录实际查看的时间及证据；抽帧不代表逐帧观看。修复后复查并更新状态。', '']
+    lines += ['## 信息流短视频复核（适用时）', '',
+              '按实际片长记录时间码、可见动作与声音。只检查片段时标出它在全片中的位置。', '',
+              '- [ ] 首帧与静音前 3 秒最先看见什么，哪个变化让人想往下看？',
+              '- [ ] 开声后多了什么线索，下一段怎样推进？最可能划走的时段和改法是什么？',
+              '- [ ] 品牌何时首次出现，产品作用何时看得懂，行动提示在哪里（如有）？',
+              '- [ ] 哪个动作或声音回应了开场？缺少播放证据的项目保留待核验。', '']
     (output / 'quality-check.md').write_text('\n'.join(lines), encoding='utf-8')
     print(json.dumps({'technical_status': report['technical_status'], 'overall_status': report['overall_status'],
                       'report': str(output / 'quality-check.md'), 'contact_sheet': report['contact_sheet']},
